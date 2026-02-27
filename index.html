@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collect the Pieces of My Heart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Cinzel:wght@400;600&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======================== CANVAS (stars + particles) ======================== -->
+  <canvas id="starCanvas"></canvas>
+
+  <!-- ======================== ACT 1 – CINEMATIC INTRO ======================== -->
+  <section id="act1" class="act active">
+    <div class="intro-content">
+      <div class="line-group">
+        <p class="intro-line" id="line1">In a world of 8 billion people…</p>
+        <p class="intro-line" id="line2">Somehow…</p>
+        <p class="intro-line italic" id="line3">I found you.</p>
+      </div>
+
+      <div class="photo-wrapper" id="photoWrapper">
+        <div class="photo-glow"></div>
+        <img
+          src="her-img.jpeg"
+          alt="Her"
+          id="herPhoto"
+          class="her-photo"
+        />
+      </div>
+
+      <button class="enter-btn" id="enterBtn">
+        <span class="btn-text">Enter My Heart</span>
+        <span class="btn-ring"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ======================== ACT 2 – FLOATING HEARTS ======================== -->
+  <section id="act2" class="act">
+    <div class="act2-header">
+      <h2 class="act2-title">Collect the Pieces of My Heart</h2>
+      <p class="act2-sub">Each heart holds a truth I've kept for you.</p>
+    </div>
+
+    <div id="heartsContainer" class="hearts-container"></div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-label" id="progressLabel">💖 0 / 12 Pieces Collected</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Message Modal -->
+    <div id="msgOverlay" class="msg-overlay">
+      <div class="msg-card" id="msgCard">
+        <div class="msg-card-inner">
+          <div class="msg-ornament">✦ ✦ ✦</div>
+          <p class="msg-text" id="msgText"></p>
+          <div class="msg-ornament bottom">✦ ✦ ✦</div>
+          <button class="msg-close" id="msgClose">Close</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ACT 3 – FINAL REVEAL ======================== -->
+  <section id="act3" class="act">
+    <div class="act3-bg-photo">
+      <img
+        src="her-img.jpeg"
+        alt="Her"
+        id="finalPhoto"
+      />
+      <div class="act3-veil"></div>
+    </div>
+
+    <div class="act3-content">
+      <p class="final-line" id="fl1"></p>
+      <p class="final-line italic" id="fl2"></p>
+      <p class="final-line" id="fl3"></p>
+      <h1 class="birthday-text" id="birthdayText"></h1>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+  </section>
+
+  <!-- ======================== AUDIO ======================== -->
+  <!--
+    Replace the src below with a real audio file path, e.g. "song.mp3"
+    A royalty-free placeholder URL is used here so the element exists.
+  -->
+  <audio id="bgAudio" loop preload="none">
+    <source src="dooron_dooron.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
